@@ -1,7 +1,7 @@
 Example Double Insulated Bell Chime Transformer Part Number DAT01A (Greenbrook.co.uk)
 In-built thermal cut-out, short circuit and overload protection self re-setting. 4/8/12V AC Output @ 1A.
 
-Datasheet https://www.greenbrook.co.uk/pub/media/pdfs/DAT01AIns.pdf
+Datasheet https://www.greenbrook.co.uk/media/pdfs/DAT01AIns.pdf
 
 Available from a number of distributors, example https://www.tlc-direct.co.uk/Products/TCTR7.html
 
