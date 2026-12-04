@@ -21,7 +21,7 @@ The main develpment code is https://github.com/DitroniX/IPEM-IoT-Power-Energy-Mo
 
 ## **Further Information**
 
-Additional information, and other technical details on this project, maybe found in the related repository pages.
+Additional information, and other technical details on this project, may be found in the related repository pages.
 
 **Repository Folders**
 

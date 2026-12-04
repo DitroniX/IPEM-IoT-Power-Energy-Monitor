@@ -69,7 +69,7 @@ https://github.com/DitroniX/IPEM-IoT-Power-Energy-Monitor/wiki
   * Web Listner
   * PWM Switches added: /pwm-local, /pwm-remote, /pwm-on, /pwm-off, /pwm-test
   * DAC Switches added: /dac-local, /dac-remote, /dac-on, /dac-off, /dac-test
-  * Seperate switches dac-remote and pwm-remote, allow you to remotely send a fixed value to pwm / dac output.  Ideal for scenes etc.  Remote turns off or over-rides CT for pwm/dac.
+  * Separate switches dac-remote and pwm-remote, allow you to remotely send a fixed value to pwm / dac output.  Ideal for scenes etc.  Remote turns off or over-rides CT for pwm/dac.
 
   **DOMOTICZ** https://github.com/DitroniX/IPEM-IoT-Power-Energy-Monitor/wiki/Domoticz-Variables
 

@@ -1,4 +1,4 @@
-The below example Serial ouput is based on DisplayRegisters with a false argument. Refresh Values and Display. Default false = Mute Expanded Info to Serial
+The below example Serial output is based on DisplayRegisters with a false argument. Refresh Values and Display. Default false = Mute Expanded Info to Serial
 
 Only some Indexes have a value, as defined in Domoticz Devices Setup. Example below
 
