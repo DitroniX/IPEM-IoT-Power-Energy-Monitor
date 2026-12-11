@@ -3,18 +3,40 @@
 
 Read the chosen example’s README, configuration and source header before building or flashing. Match its board or hardware revision, dependencies, upload port and serial settings to your setup.
 
-| Folder | Contents |
+### Metering and calibration
+
+| Example or folder | What it provides |
 | --- | --- |
-| [Home Assistant](Home%20Assistant/) | Home Assistant or ESPHome examples and configuration. |
-| [IPEM-1 Test Code DCV IN Voltage](IPEM-1_Test_Code_DCV_IN_Voltage/) | Arduino sketches. |
-| [IPEM-1 Test Code NTC Temperature](IPEM-1_Test_Code_NTC_Temperature/) | Arduino sketches. |
-| [IPEM-1 Test Code OLED](IPEM-1_Test_Code_OLED/) | Arduino sketches. |
-| [IPEM-1 Test Code RGB LED](IPEM-1_Test_Code_RGB_LED/) | Arduino sketches. |
-| [IPEM-1 Test Code User Button](IPEM-1_Test_Code_User_Button/) | Arduino sketches. |
-| [IPEM-1 Test Code Wifi](IPEM-1_Test_Code_Wifi/) | Arduino sketches. |
-| [IPEM 1 Test Code ATM90E32 ATM90E36](IPEM_1_Test_Code_ATM90E32_ATM90E36/) | PlatformIO project files and examples. |
-| [IPEM 1 Test Code CT4 Clamp](IPEM_1_Test_Code_CT4_Clamp/) | Arduino sketches. |
-| [IPEM 1 Test Code I2C Scanner EEPROM](IPEM_1_Test_Code_I2C_Scanner_EEPROM/) | Arduino sketches. |
+| [IPEM-1 Test Code DCV IN Voltage](IPEM-1_Test_Code_DCV_IN_Voltage/) | Read and report the scaled DC voltage input. |
+| [IPEM 1 Test Code ATM90E32 ATM90E36](IPEM_1_Test_Code_ATM90E32_ATM90E36/) | Exercise the named ATM90-series metering chip and inspect its measurements. |
+| [IPEM 1 Test Code CT4 Clamp](IPEM_1_Test_Code_CT4_Clamp/) | Read a current-transformer input and inspect the measured values. |
+
+### Inputs, outputs and I²C peripherals
+
+| Example or folder | What it provides |
+| --- | --- |
+| [IPEM-1 Test Code NTC Temperature](IPEM-1_Test_Code_NTC_Temperature/) | Read and calculate temperature from the NTC input. |
+| [IPEM-1 Test Code RGB LED](IPEM-1_Test_Code_RGB_LED/) | Exercise the addressable RGB LED output. |
+| [IPEM-1 Test Code User Button](IPEM-1_Test_Code_User_Button/) | Observe the user-button input and its reported state. |
+| [IPEM 1 Test Code I2C Scanner EEPROM](IPEM_1_Test_Code_I2C_Scanner_EEPROM/) | Scan the I²C bus and check the EEPROM example for stored data operations. |
+
+### Communications
+
+| Example or folder | What it provides |
+| --- | --- |
+| [IPEM-1 Test Code Wifi](IPEM-1_Test_Code_Wifi/) | Scan for nearby Wi-Fi networks and report them to serial. |
+
+### Display and storage
+
+| Example or folder | What it provides |
+| --- | --- |
+| [IPEM-1 Test Code OLED](IPEM-1_Test_Code_OLED/) | Exercise the OLED display and verify the output shown. |
+
+### Integrations and applications
+
+| Example or folder | What it provides |
+| --- | --- |
+| [Home Assistant](Home%20Assistant/) | Home Assistant and ESPHome configuration or component examples for this board. |
 <!-- /ditronix-code-index -->
 
 **IPEM ESP32 ATM90E32 ATM90E36 IoT Power Energy Monitor**
