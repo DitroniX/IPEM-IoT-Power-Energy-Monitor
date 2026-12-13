@@ -1,3 +1,5 @@
+**PlatformIO environment** · `wemos_d1_mini32` (board `wemos_d1_mini32`). Use this project’s `platformio.ini`. Build with `pio run -e wemos_d1_mini32`, then add `-t upload` to upload.
+
 
 Further details on this code options can be found in our Wiki
 https://github.com/DitroniX/IPEM-IoT-Power-Energy-Monitor/wiki/IPEM-ESP32-ATM90E32-ATM90E36-Test-Code

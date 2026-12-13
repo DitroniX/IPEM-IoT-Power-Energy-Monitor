@@ -1,5 +1,7 @@
 # IPEM Home Assistant examples
 
+**ESPHome setup** · Open [`ipem-test.yaml`](ipem-test.yaml). The YAML sets the board to `esp32dev`. Fill in any required `!secret` values in your local `secrets.yaml`. Validate the YAML in ESPHome Device Builder before installing it.
+
 Home Assistant or ESPHome examples and configuration for this repository.
 
 ## Example index

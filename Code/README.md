@@ -1,3 +1,5 @@
+**Arduino IDE board** · Select **WEMOS D1 MINI ESP32** for the D1 mini ESP32 hardware used by these sketches. Open the example sketch and select the connected port.
+
 <!-- ditronix-code-index -->
 ## Example index
 
