@@ -37,7 +37,13 @@ These reports cover the named radio modules and the tests identified in each rep
 
 - [ESP32-WROOM-32 Wi-Fi Certificate](ESP32-WROOM-32_Wi-Fi_Certificate.pdf)
 
-## Wireless programme and interoperability records
+### RF test tools
+
+[RF test tools in Code Docs](https://docs.ditronix.net/code/rf-test-tools/) explains the vendor firmware and reference examples.
+
+- [ESP32 RF test guide](https://docs.espressif.com/projects/esp-test-tools/en/latest/esp32/development_stage/rf_test_guide/rf_test_guide.html)
+
+## Wireless programme and interoperability records (includes Bluetooth / BLE)
 
 - [ESP-WROOM-32 BQB Certification](ESP-WROOM-32%20BQB%20Certification.pdf)
 
