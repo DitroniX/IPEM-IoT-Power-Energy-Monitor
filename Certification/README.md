@@ -6,28 +6,36 @@ Certification and compliance reference documents. Each PDF identifies the equipm
 
 [IPEM Power and Energy Monitor documentation](https://ditronix.github.io/projects/ipem/) · [Datasheets and Information](../Datasheets%20and%20Information/README.md)
 
-## Europe (CE)
+## RF Module Certification
+
+These reports cover the named radio modules and the tests identified in each report.
+
+### Europe (CE)
 
 **United Kingdom.** Great Britain recognises CE marking for products covered by the applicable regulations. In Northern Ireland, CE marking applies under the relevant rules, with UKNI added where a UK conformity assessment body carries out a required third-party assessment. See [UK government guidance for Great Britain](https://www.gov.uk/guidance/placing-ukca-or-ce-marked-products-on-the-market-in-great-britain) and [Northern Ireland radio equipment guidance](https://www.gov.uk/government/publications/radio-equipment-regulations-2017/radio-equipment-regulations-2017-northern-ireland).
 
 - [Espressif Systems ESP32 B2006184 RED Appendix Final](Espressif%20Systems%20ESP32%20B2006184%20RED%20Appendix%20Final.pdf)
 - [Espressif Systems ESP32 B2006184 RED Final](Espressif%20Systems%20ESP32%20B2006184%20RED%20Final.pdf)
 
-## United States (FCC)
+### United States (FCC)
 
 - [ESP-WROOM-32 FCC (BT) Certification](ESP-WROOM-32%20FCC%20%28BT%29%20Certification.pdf)
 - [ESP-WROOM-32 FCC (Wi-Fi + BT4.0) Certification](ESP-WROOM-32%20FCC%20%28Wi-Fi%20%2B%20BT4.0%29%20Certification.pdf)
 
-## Canada (IC / ISED)
+### Canada (IC / ISED)
 
 - [ESP32-WROOM-32 IC Certification](ESP32-WROOM-32%20IC%20Certification.pdf)
 
-## Other regional documents
+### Other regional documents
 
 - [ESP-WROOM-32 SRRC Certification](ESP-WROOM-32%20SRRC%20Certification.pdf)
 - [ESP32-WROOM-32 & ESP-WROOM-32 MIC Certification](ESP32-WROOM-32%20%26%20ESP-WROOM-32%20MIC%20Certification.pdf)
 - [ESP32-WROOM-32 NCC Certification](ESP32-WROOM-32%20NCC%20Certification.pdf)
 - [ESP32-WROOM-32 SRRC Certification](ESP32-WROOM-32%20SRRC%20Certification.pdf)
+
+### Other certification PDFs module reports
+
+- [ESP32-WROOM-32 Wi-Fi Certificate](ESP32-WROOM-32_Wi-Fi_Certificate.pdf)
 
 ## Wireless programme and interoperability records
 
@@ -35,7 +43,6 @@ Certification and compliance reference documents. Each PDF identifies the equipm
 
 ## Other certification PDFs
 
-- [ESP32-WROOM-32 Wi-Fi Certificate](ESP32-WROOM-32_Wi-Fi_Certificate.pdf)
 - [Microchip REACH Statement](Microchip_REACH_Statement.pdf)
 - [Microchip RoHS Certificate](Microchip_RoHS_Certificate.pdf)
 
