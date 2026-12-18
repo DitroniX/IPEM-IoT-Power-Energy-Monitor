@@ -1,3 +1,7 @@
+## Getting started
+
+Open an example from this folder, read its local README and source configuration, select the matching board and port, install the required libraries, and upload using the documented serial settings.
+
 # IPEM Home Assistant examples
 
 **ESPHome setup** · Open [`ipem-test.yaml`](ipem-test.yaml). The YAML sets the board to `esp32dev`. Fill in any required `!secret` values in your local `secrets.yaml`. Validate the YAML in ESPHome Device Builder before installing it.
