@@ -1,9 +1,17 @@
 ## IPEM ESP32 ATM90E32 ATM90E36 IoT Power Energy Monitor SDK
 
-### NOTE: 20th March 2026. This version of IPEM has been superseded with the new improved [IPEM Plus](https://github.com/DitroniX/IPEM-Plus-ESP32-C5-LoRa-LoRaWAN-IoT-Mains-Power-Energy-Monitor)
-**IPEM Plus**  is a self-contained ESP32-C5 based IoT monitoring board. Ideal for local, or remoting, monitoring requirements.
+### NOTE: This version has now been superseded by:
 
-**IPEM Plus**  connectivity allows Wi-Fi connections to 2.4GHz or 5GHz, with Bluetooth, Thread and Zigbee. In addition, you may also use the inbuilt LoRa Radio IoT 850 MHz through to 930 MHz.
+- [IPEM S3-AI](https://github.com/DitroniX/IPEM-S3-AI-ESP32-S3-IoT-Ethernet-Mains-Power-Energy-Monitor) — [Documentation](https://docs.ditronix.net/projects/ipem-s3-ai/)
+- [IPEM SIX](https://github.com/DitroniX/IPEM-SIX-ESP32C5-ATM90E32-IoT-Mains-Power-Energy-Monitor) — [Documentation](https://docs.ditronix.net/projects/ipem-six/)
+- [IPEM Plus](https://github.com/DitroniX/IPEM-Plus-ESP32-C5-LoRa-LoRaWAN-IoT-Mains-Power-Energy-Monitor) — [Documentation](https://docs.ditronix.net/projects/ipem-plus/)
+- [IPEM NB-IoT](https://github.com/DitroniX/IPEM-NBIoT-ESP32C5-ATM90E36-SIM7070G-GPRS-IoT-Mains-Power-Energy-Monitor) — [Documentation](https://docs.ditronix.net/projects/ipem-nb-iot/)
+- [EPEM E32](https://github.com/DitroniX/EPEM-Ethernet-Power-Energy-Monitor) — [Documentation](https://docs.ditronix.net/projects/epem/)
+- [EPEM E36](https://github.com/DitroniX/EPEM-Ethernet-Power-Energy-Monitor) — [Documentation](https://docs.ditronix.net/projects/epem/)
+- [IPEM PiHat](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor) — [Documentation](https://docs.ditronix.net/projects/ipem-pihat/)
+- [IPEM PiHat Lite](https://github.com/DitroniX/IPEM-PiHat-IoT-Power-Energy-Monitor) — [Documentation](https://docs.ditronix.net/projects/ipem-pihat/)
+
+Choose the model that suits your sensing and connectivity requirements using the comparison below. This repository remains available for documentation and firmware for the original IPEM E32 and E36 boards.
 
 ### [Compare Mains Power IoT Energy Monitors](https://ditronix.net/pages/compare-mains-power-energy-monitors)
 -----------
