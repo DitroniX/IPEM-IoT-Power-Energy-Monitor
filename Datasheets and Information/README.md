@@ -9,6 +9,7 @@ The colour PDF helps distinguish signals and connections when viewing the schema
 | --- | --- | --- |
 | ESP32UE ATM90E36 Variant SDK 1.2306.204P | [Colour](IPEM%20ESP32UE%20ATM90E36%20Variant%20SDK%201.2306.204P%20Schematic.pdf) | Not Available |
 | ESP32UE ATM90E32 Variant SDK 1.2304.203P | [Colour](IPEM%20ESP32UE%20ATM90E32%20Variant%20SDK%201.2304.203P%20Schematic.pdf) | Not Available |
+| ESP32 ATM90E32 ATM90E36 Variant SDK 1.2303.201PU | [Colour](IPEM%20ESP32%20ATM90E32%20ATM90E36%20Variant%20SDK%201.2303.201PU%20Schematic.pdf) | Not Available |
 | ESP32 ATM90E32 ATM90E36 SDK 1.2302.201P | [Colour](IPEM%20ESP32%20ATM90E32%20ATM90E36%20SDK%201.2302.201P%20Schematic.pdf) | Not Available |
 | 1.2303.202P | Not Available | Not Available |
 <!-- schematic-pdf-table:end -->
@@ -35,7 +36,6 @@ Hardware reference files, component documents and design graphics available in t
 - [ESP32-WROOM-32E Datasheet](ESP32-WROOM-32E%20Datasheet.pdf)
 - [GreenBrook DAT01A Transformer](GreenBrook%20DAT01A%20Transformer.pdf)
 - [IPEM AC Input Connections](IPEM%20AC%20Input%20Connections.pdf)
-- [IPEM ESP32 ATM90E32 ATM90E36 Variant SDK 1.2303.201PU](IPEM%20ESP32%20ATM90E32%20ATM90E36%20Variant%20SDK%201.2303.201PU.pdf)
 - [Microchip Platform Energy Monitors](Microchip%20Platform%20Energy%20Monitors.pdf)
 - [Microchip-ATM90E3x Brochure](Microchip-ATM90E3x%20Brochure.pdf)
 - [SCT013-000-100A-50mA](SCT013-000-100A-50mA.pdf)
