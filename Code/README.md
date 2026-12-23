@@ -12,7 +12,7 @@ Use this folder to explore the code and firmware for **IPEM Power and Energy Mon
 <!-- ditronix-guide-links -->
 ## Find a guide
 
-[Project overview](https://docs.ditronix.net/projects/ipem/) · [GitHub Wiki](https://github.com/DitroniX/IPEM-IoT-Power-Energy-Monitor/wiki) · [Discussions](https://github.com/DitroniX/IPEM-IoT-Power-Energy-Monitor/discussions)
+[Project overview](https://docs.ditronix.net/projects/ipem/) · [GitHub Wiki](https://github.com/DitroniX/IPEM-IoT-Power-Energy-Monitor/wiki) · [Board updates (GitHub Wiki)](https://github.com/DitroniX/IPEM-IoT-Power-Energy-Monitor/wiki/Updates) · [Discussions](https://github.com/DitroniX/IPEM-IoT-Power-Energy-Monitor/discussions)
 <!-- /ditronix-guide-links -->
 
 ### Metering and calibration

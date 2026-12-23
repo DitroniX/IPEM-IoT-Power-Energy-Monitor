@@ -19,7 +19,7 @@ Choose the model that suits your sensing and connectivity requirements using the
 <!-- ditronix-guide-links -->
 ## Find a guide
 
-[Project overview](https://docs.ditronix.net/projects/ipem/) · [Code docs](https://docs.ditronix.net/code/IPEM-IoT-Power-Energy-Monitor/) · [GitHub Wiki](https://github.com/DitroniX/IPEM-IoT-Power-Energy-Monitor/wiki) · [Discussions](https://github.com/DitroniX/IPEM-IoT-Power-Energy-Monitor/discussions)
+[Project overview](https://docs.ditronix.net/projects/ipem/) · [Code docs](https://docs.ditronix.net/code/IPEM-IoT-Power-Energy-Monitor/) · [GitHub Wiki](https://github.com/DitroniX/IPEM-IoT-Power-Energy-Monitor/wiki) · [Board updates (GitHub Wiki)](https://github.com/DitroniX/IPEM-IoT-Power-Energy-Monitor/wiki/Updates) · [Discussions](https://github.com/DitroniX/IPEM-IoT-Power-Energy-Monitor/discussions)
 <!-- /ditronix-guide-links -->
 
 ### Original IPEM E32 and E36
