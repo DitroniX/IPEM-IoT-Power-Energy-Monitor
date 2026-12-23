@@ -15,6 +15,13 @@ Choose the model that suits your sensing and connectivity requirements using the
 
 ### [Compare Mains Power IoT Energy Monitors](https://ditronix.net/pages/compare-mains-power-energy-monitors)
 -----------
+
+<!-- ditronix-guide-links -->
+## Find a guide
+
+[Project overview](https://docs.ditronix.net/projects/ipem/) · [Code docs](https://docs.ditronix.net/code/IPEM-IoT-Power-Energy-Monitor/) · [GitHub Wiki](https://github.com/DitroniX/IPEM-IoT-Power-Energy-Monitor/wiki) · [Discussions](https://github.com/DitroniX/IPEM-IoT-Power-Energy-Monitor/discussions)
+<!-- /ditronix-guide-links -->
+
 ### Original IPEM E32 and E36
 
 **250112 UPDATED FIRMWARE**: [**FliX**](https://github.com/DitroniX/FLIX-DitroniX-Power-Energy-Monitors-Firmware) is an Integrated Firmware for DitroniX Power Energy Monitor SDK Boards
@@ -135,7 +142,6 @@ board variants will have FOUR CT inputs.
  - **Size** 70 mm x 53 mm
 
 
-
 ------------
 
 **In The Box**
@@ -144,7 +150,6 @@ board variants will have FOUR CT inputs.
 
 External Antenna Version
 ![Display-Type-B](https://ditronix.net/wp-content/uploads/2023/07/IPEM-ESP32UE-ATM90E32-IoT-Power-Energy-Monitor-In-the-Box-scaled.jpg?raw=true)
-
 
 
 Our SDKs are WeMos D1 Mini flashing compatible

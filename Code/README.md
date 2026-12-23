@@ -5,6 +5,16 @@
 
 \r\n### Getting started\r\n\r\nOpen the selected example folder, review its README and configuration, then select the matching board, libraries, port and serial settings before uploading.\r\n\r\n\r\n### Getting started\r\n\r\nOpen the selected example folder, review its README and configuration, then select the matching board, libraries, port and serial settings before uploading.\r\n\r\nRead the chosen example’s README, configuration and source header before building or flashing. Match its board or hardware revision, dependencies, upload port and serial settings to your setup.
 
+<!-- ditronix-code-introduction -->
+Use this folder to explore the code and firmware for **IPEM Power and Energy Monitor**. Choose an example for your hardware, read its README, and check its dependencies and configuration before building or uploading.
+<!-- /ditronix-code-introduction -->
+
+<!-- ditronix-guide-links -->
+## Find a guide
+
+[Project overview](https://docs.ditronix.net/projects/ipem/) · [GitHub Wiki](https://github.com/DitroniX/IPEM-IoT-Power-Energy-Monitor/wiki) · [Discussions](https://github.com/DitroniX/IPEM-IoT-Power-Energy-Monitor/discussions)
+<!-- /ditronix-guide-links -->
+
 ### Metering and calibration
 
 | Example or folder | What it provides |
@@ -122,4 +132,3 @@ Code/
 ├── IPEM-1_Test_Code_User_Button/
 ├── IPEM-1_Test_Code_Wifi/
 ```
-
