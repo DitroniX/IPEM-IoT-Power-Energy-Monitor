@@ -1,4 +1,26 @@
-## IPEM ESP32 ATM90E32 ATM90E36 IoT Power Energy Monitor SDK
+# IPEM ESP32 ATM90E32 ATM90E36 IoT Power Energy Monitor SDK
+
+<!-- ditronix-project-overview -->
+The original IPEM E32 and E36 boards combine ESP32 processing with dedicated mains power and energy metering.
+<!-- /ditronix-project-overview -->
+
+<!-- ditronix-guide-links -->
+## Find a guide
+
+[Project overview](https://docs.ditronix.net/projects/ipem/) · [Code docs](https://docs.ditronix.net/code/IPEM-IoT-Power-Energy-Monitor/) · [GitHub Wiki](https://github.com/DitroniX/IPEM-IoT-Power-Energy-Monitor/wiki) · [Board updates (GitHub Wiki)](https://github.com/DitroniX/IPEM-IoT-Power-Energy-Monitor/wiki/Updates) · [Discussions](https://github.com/DitroniX/IPEM-IoT-Power-Energy-Monitor/discussions)
+<!-- /ditronix-guide-links -->
+
+<!-- ditronix-project-at-a-glance -->
+## Board at a glance
+
+| What it offers | Details |
+| --- | --- |
+| Generation | Original IPEM platform; newer alternatives are listed below. |
+| Meter variants | ATM90E32 or ATM90E36; match the firmware to the fitted IC. |
+| Inputs | AC voltage references and current-clamp sensing. |
+| Interfaces | I²C display and peripheral connections. |
+| Resources | Retained board documentation and firmware examples. |
+<!-- /ditronix-project-at-a-glance -->
 
 ### NOTE: This version has now been superseded by:
 
@@ -16,11 +38,7 @@ Choose the model that suits your sensing and connectivity requirements using the
 ### [Compare Mains Power IoT Energy Monitors](https://ditronix.net/pages/compare-mains-power-energy-monitors)
 -----------
 
-<!-- ditronix-guide-links -->
-## Find a guide
 
-[Project overview](https://docs.ditronix.net/projects/ipem/) · [Code docs](https://docs.ditronix.net/code/IPEM-IoT-Power-Energy-Monitor/) · [GitHub Wiki](https://github.com/DitroniX/IPEM-IoT-Power-Energy-Monitor/wiki) · [Board updates (GitHub Wiki)](https://github.com/DitroniX/IPEM-IoT-Power-Energy-Monitor/wiki/Updates) · [Discussions](https://github.com/DitroniX/IPEM-IoT-Power-Energy-Monitor/discussions)
-<!-- /ditronix-guide-links -->
 
 ### Original IPEM E32 and E36
 
