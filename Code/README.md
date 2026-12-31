@@ -94,7 +94,7 @@ Electronics engineer, software developer, R&D support, RF engineering, product c
 
 Life is one long exciting learning curve, help others by setting the seed to knowledge.
 
-<p align="center"><a href="https://www.stem.org.uk/"><img src="https://raw.githubusercontent.com/DitroniX/DitroniX/main/Files/STEM%20Learning.png" alt="DitroniX supporting STEM Learning" width="49%"></a> <img src="https://raw.githubusercontent.com/DitroniX/DitroniX/main/Files/STEM%20Ambassadors%20Volunteer.png" alt="STEM Ambassadors Volunteer" width="49%"></p>
+<p align="center"><a href="https://www.stem.org.uk/"><img src="https://raw.githubusercontent.com/DitroniX/DitroniX/main/Files/DitroniX-STEM-Make-Learn-Share.png" alt="Supporting STEM learning — Make. Learn. Share. — Science, Technology, Engineering and Maths — DitroniX.net" width="640"></a></p>
 
 <!-- codex-code-tree -->
 ## Code tree
